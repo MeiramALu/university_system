@@ -1,0 +1,33 @@
+# База данных (локальная)
+db.sqlite3
+db.sqlite3-journal
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+/env/
+/venv/
+
+# Настройки PyCharm
+.idea/
+*.iml
+
+# Временные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Медиа-файлы (загрузки пользователей)
+media/
+
+# Статические файлы (если вы используете collectstatic)
+staticfiles/
+
+# Файлы окружения и секреты
+.env
+local_settings.py
+
+# Системные файлы
+.DS_Store
+Thumbs.db
